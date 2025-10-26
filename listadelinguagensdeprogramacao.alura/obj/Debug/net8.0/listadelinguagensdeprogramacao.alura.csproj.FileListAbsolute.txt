@@ -1,0 +1,14 @@
+C:\Users\pesso.000\source\repos\listadelinguagensdeprogramacao.alura\listadelinguagensdeprogramacao.alura\bin\Debug\net8.0\listadelinguagensdeprogramacao.alura.exe
+C:\Users\pesso.000\source\repos\listadelinguagensdeprogramacao.alura\listadelinguagensdeprogramacao.alura\bin\Debug\net8.0\listadelinguagensdeprogramacao.alura.deps.json
+C:\Users\pesso.000\source\repos\listadelinguagensdeprogramacao.alura\listadelinguagensdeprogramacao.alura\bin\Debug\net8.0\listadelinguagensdeprogramacao.alura.runtimeconfig.json
+C:\Users\pesso.000\source\repos\listadelinguagensdeprogramacao.alura\listadelinguagensdeprogramacao.alura\bin\Debug\net8.0\listadelinguagensdeprogramacao.alura.dll
+C:\Users\pesso.000\source\repos\listadelinguagensdeprogramacao.alura\listadelinguagensdeprogramacao.alura\bin\Debug\net8.0\listadelinguagensdeprogramacao.alura.pdb
+C:\Users\pesso.000\source\repos\listadelinguagensdeprogramacao.alura\listadelinguagensdeprogramacao.alura\obj\Debug\net8.0\listadelinguagensdeprogramacao.alura.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pesso.000\source\repos\listadelinguagensdeprogramacao.alura\listadelinguagensdeprogramacao.alura\obj\Debug\net8.0\listadelinguagensdeprogramacao.alura.AssemblyInfoInputs.cache
+C:\Users\pesso.000\source\repos\listadelinguagensdeprogramacao.alura\listadelinguagensdeprogramacao.alura\obj\Debug\net8.0\listadelinguagensdeprogramacao.alura.AssemblyInfo.cs
+C:\Users\pesso.000\source\repos\listadelinguagensdeprogramacao.alura\listadelinguagensdeprogramacao.alura\obj\Debug\net8.0\listadelinguagensdeprogramacao.alura.csproj.CoreCompileInputs.cache
+C:\Users\pesso.000\source\repos\listadelinguagensdeprogramacao.alura\listadelinguagensdeprogramacao.alura\obj\Debug\net8.0\listadelinguagensdeprogramacao.alura.dll
+C:\Users\pesso.000\source\repos\listadelinguagensdeprogramacao.alura\listadelinguagensdeprogramacao.alura\obj\Debug\net8.0\refint\listadelinguagensdeprogramacao.alura.dll
+C:\Users\pesso.000\source\repos\listadelinguagensdeprogramacao.alura\listadelinguagensdeprogramacao.alura\obj\Debug\net8.0\listadelinguagensdeprogramacao.alura.pdb
+C:\Users\pesso.000\source\repos\listadelinguagensdeprogramacao.alura\listadelinguagensdeprogramacao.alura\obj\Debug\net8.0\listadelinguagensdeprogramacao.alura.genruntimeconfig.cache
+C:\Users\pesso.000\source\repos\listadelinguagensdeprogramacao.alura\listadelinguagensdeprogramacao.alura\obj\Debug\net8.0\ref\listadelinguagensdeprogramacao.alura.dll
